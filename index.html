@@ -135,6 +135,10 @@ p{margin:0}
 .vista.movil{max-width:320px}
 .portada-login{display:block;width:100%;max-width:360px;height:auto;justify-self:center;border-radius:14px}
 @media (min-width:1200px){.portada-login{max-width:420px;max-height:72vh;width:auto}.hero h1{font-size:clamp(3.2rem,4.2vw,4.6rem)}}
+.celular{position:relative;justify-self:center;width:min(300px,100%);aspect-ratio:9/18.5;display:flex;align-items:center;padding:14px;background:#0f1d33;border:10px solid #020509;border-radius:44px;box-shadow:0 0 0 2px #5b6f86,0 24px 50px rgba(0,0,0,.5)}
+.celular::before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:34%;height:22px;background:#020509;border-radius:12px}
+.celular img{display:block;width:100%;height:auto;border-radius:14px}
+@media (min-width:1200px){.celular{width:min(340px,37vh)}}
 </style>
 </head>
 <body>
@@ -146,7 +150,6 @@ p{margin:0}
       <a class="enlace" href="#modulos">Módulos</a>
       <a class="enlace" href="#sistema">El sistema</a>
       <a class="enlace" href="#preguntas">Preguntas</a>
-      <a class="ingresar" href="https://sistema.hactechagro.com">Ingresar</a>
       <a class="btn btn-menta" href="#contacto">Solicita una demostración</a>
     </nav>
   </div>
@@ -162,7 +165,7 @@ p{margin:0}
       <ul class="datos"><li>Funciona sin señal</li><li>Se instala sin tienda de apps</li><li>Perfiles por usuario</li></ul>
     </div>
 
-    <img class="portada-login" src="demo-login.png" width="266" height="450" alt="Pantalla de inicio de sesión de HAC-TechAgro">
+    <div class="celular"><img src="demo-login.png" width="266" height="450" alt="Inicio de sesión de HAC-TechAgro en un celular"></div>
   </div>
 </header>
 
