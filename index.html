@@ -12,7 +12,7 @@
 <meta property="og:description" content="Cortes, rendimiento por operador y monitoreo de plagas en un solo sistema, desde el celular y sin depender de la señal.">
 <meta property="og:url" content="https://hactechagro.com/">
 <meta property="og:image" content="https://hactechagro.com/portada.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a1628'/%3E%3Cpath d='M9 8v16M23 8v16M9 16h14' stroke='%2346c37b' stroke-width='3.5' fill='none' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -104,15 +104,20 @@ p{margin:0}
 .galeria{max-width:none}
 .vista{display:block;padding-bottom:18px}
 .vista img{display:block;width:100%;height:auto;border:1px solid var(--linea);border-radius:10px}
+.logo img{height:1.8em;width:auto;vertical-align:middle;margin-right:8px}
+.datos{display:flex;flex-wrap:wrap;gap:8px 28px;margin:26px 0 0;padding-left:18px;color:#c9d3df;font-size:.95rem}
+.datos li::marker{color:var(--menta)}
+@media (max-width:400px){.logo{font-size:1.15rem}}
 </style>
 </head>
 <body>
 
 <header class="oscuro">
   <div class="wrap barra">
-    <a class="logo" href="#inicio">HAC-Tech<span>Agro</span></a>
+    <a class="logo" href="#inicio"><img src="logo.png" alt="">HAC-Tech<span>Agro</span></a>
     <nav class="nav" aria-label="Principal">
       <a class="enlace" href="#modulos">Módulos</a>
+      <a class="enlace" href="#sistema">El sistema</a>
       <a class="enlace" href="#preguntas">Preguntas</a>
       <a class="ingresar" href="https://sistema.hactechagro.com">Ingresar</a>
       <a class="btn btn-menta" href="#contacto">Solicita una demostración</a>
@@ -125,8 +130,9 @@ p{margin:0}
       <p class="sub">Registra la cosecha, mide el rendimiento de cada operador y vigila plagas y enfermedades desde el celular. Funciona aunque se vaya la señal.</p>
       <div class="acciones">
         <a class="btn btn-menta" href="#contacto">Solicita una demostración</a>
-        <a class="btn btn-linea" href="#modulos">Ver módulos</a>
+        <a class="btn btn-linea" href="#sistema">Ver el sistema</a>
       </div>
+      <ul class="datos"><li>Funciona sin señal</li><li>Se instala sin tienda de apps</li><li>Perfiles por usuario</li></ul>
     </div>
 
     <div class="reporte" role="img" aria-label="Ejemplo de reporte: incidencia por bloque y operadores con registros del día">
@@ -291,7 +297,7 @@ p{margin:0}
 
 <footer class="pie oscuro">
   <div class="wrap">
-    <a class="logo" href="#inicio">HAC-Tech<span>Agro</span></a>
+    <a class="logo" href="#inicio"><img src="logo.png" alt="">HAC-Tech<span>Agro</span></a>
     <p>Soluciones tecnológicas para una agricultura más eficiente</p>
   </div>
 </footer>
