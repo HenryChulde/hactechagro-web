@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HAC-TechAgro | Sistema de trazabilidad para fincas florícolas</title>
+<meta name="description" content="Registra cortes, mide el rendimiento de cada operador y vigila plagas y enfermedades desde el celular. Funciona aunque se vaya la señal. Solicita una demostración.">
+<meta name="theme-color" content="#0a1628">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_EC">
+<meta property="og:title" content="HAC-TechAgro | Sistema de trazabilidad para fincas florícolas">
+<meta property="og:description" content="Cortes, rendimiento por operador y monitoreo de plagas en un solo sistema, desde el celular y sin depender de la señal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a1628'/%3E%3Cpath d='M9 8v16M23 8v16M9 16h14' stroke='%2346c37b' stroke-width='3.5' fill='none' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1628;--verde:#2d6a4f;--menta:#46c37b;--fondo:#f0f4f8;--tinta:#1a202c;--suave:#475569;--linea:#d5dde7;--rojo:#c53030;--ambar:#d97706}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.6;-webkit-text-size-adjust:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+.oscuro :focus-visible{outline-color:#8fe0b0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-0.015em}
+h2{font-size:clamp(1.65rem,3.4vw,2.3rem);font-weight:700}
+h3{font-size:1.15rem;font-weight:700}
+p{margin:0}
+.oscuro{background:var(--navy);color:#fff}
+.btn{display:inline-block;font:inherit;font-weight:700;font-size:1rem;padding:14px 26px;border-radius:8px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-menta{background:var(--menta);color:var(--navy)}
+.btn-menta:hover{background:#6fd49a}
+.btn-verde{background:var(--verde);color:#fff}
+.btn-verde:hover{background:#245a42}
+.btn-linea{border-color:#5b6f86;color:#fff;font-weight:500}
+.btn-linea:hover{border-color:#8fa3bb}
+.btn-linea-claro{border-color:var(--navy);color:var(--navy);font-weight:500}
+.btn-linea-claro:hover{background:#e4ebf3}
+
+.barra{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px}
+.logo{font-size:1.4rem;font-weight:700;text-decoration:none;letter-spacing:-0.01em}
+.logo span{color:var(--menta)}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a.enlace{text-decoration:none;color:#c9d3df;font-size:.95rem}
+.nav a.enlace:hover{color:#fff}
+.nav .btn{padding:10px 18px;font-size:.95rem}
+
+.hero{display:grid;grid-template-columns:1fr;gap:48px;align-items:center;padding-top:44px;padding-bottom:84px}
+.hero h1{font-size:clamp(2.2rem,5.2vw,3.7rem);font-weight:700;letter-spacing:-0.025em;line-height:1.06}
+.hero .sub{margin-top:22px;font-size:1.15rem;line-height:1.6;color:#c9d3df;max-width:34rem}
+.hero .acciones{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+.reporte{background:#fff;color:var(--tinta);border-radius:14px;padding:24px;max-width:480px;width:100%}
+.reporte h2{font-size:1.05rem;font-weight:700;letter-spacing:0}
+.reporte .nota{font-size:.85rem;color:var(--suave);margin-top:2px}
+.fila{margin-top:18px}
+.fila .linea{display:flex;justify-content:space-between;gap:12px;font-size:.95rem;font-weight:500}
+.fila .linea b{font-weight:700}
+.pista{height:10px;background:#e6ecf2;border-radius:5px;margin-top:6px;overflow:hidden}
+.pista i{display:block;height:100%;border-radius:5px}
+.nivel{font-size:.85rem;color:var(--suave);margin-top:4px}
+.operadores{margin-top:22px;padding-top:18px;border-top:1px solid var(--linea);font-size:.95rem}
+.operadores strong{font-weight:700}
+.operadores .faltan{margin-top:4px;color:#9c4221;font-weight:500}
+
+.seccion{padding-top:84px}
+.seccion > .wrap > p.intro{margin-top:12px;font-size:1.1rem;color:var(--suave);max-width:38rem}
+.tres{margin-top:36px;display:grid;grid-template-columns:1fr;gap:28px}
+.tres > div{border-top:2px solid var(--navy);padding-top:16px}
+.tres p{margin-top:8px;color:var(--suave)}
+.mods{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:1fr;column-gap:56px}
+.mods li{padding:16px 0;border-bottom:1px solid var(--linea)}
+.mods strong{display:block;font-size:1.05rem}
+.mods span{color:var(--suave)}
+.campo{margin-top:84px;padding:64px 0}
+.campo .tres > div{border-top-color:#2a3b55}
+.campo .tres h3{color:#8fe0b0}
+.campo .tres p{color:#c9d3df}
+.faq{margin-top:28px;max-width:46rem}
+.faq details{border-bottom:1px solid var(--linea)}
+.faq summary{cursor:pointer;padding:18px 0;font-weight:700;font-size:1.05rem}
+.faq details p{padding:0 0 18px;color:var(--suave)}
+.contacto{padding:84px 0}
+.contacto .acciones{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.pie{padding:32px 0;color:#c9d3df;font-size:.95rem}
+.pie .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.pie .logo{font-size:1.1rem;color:#fff}
+
+@media (min-width:760px){
+  .tres{grid-template-columns:repeat(3,1fr);gap:32px}
+  .mods{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+  .hero{grid-template-columns:1.1fr .9fr;gap:64px}
+}
+@media (max-width:640px){
+  .nav a.enlace{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="oscuro">
+  <div class="wrap barra">
+    <a class="logo" href="#inicio">HAC-Tech<span>Agro</span></a>
+    <nav class="nav" aria-label="Principal">
+      <a class="enlace" href="#modulos">Módulos</a>
+      <a class="enlace" href="#preguntas">Preguntas</a>
+      <a class="btn btn-menta" href="#contacto">Solicita una demostración</a>
+    </nav>
+  </div>
+
+  <div class="wrap hero" id="inicio">
+    <div>
+      <h1>Cada corte, cada operador y cada plaga en un solo sistema</h1>
+      <p class="sub">Registra la cosecha, mide el rendimiento de cada operador y vigila plagas y enfermedades desde el celular. Funciona aunque se vaya la señal.</p>
+      <div class="acciones">
+        <a class="btn btn-menta" href="#contacto">Solicita una demostración</a>
+        <a class="btn btn-linea" href="#modulos">Ver módulos</a>
+      </div>
+    </div>
+
+    <div class="reporte" role="img" aria-label="Ejemplo de reporte: incidencia por bloque y operadores con registros del día">
+      <h2>Incidencia por bloque, esta semana</h2>
+      <p class="nota">Datos de ejemplo. Umbral de 5 %.</p>
+
+      <div class="fila">
+        <div class="linea"><span>Bloque 1, Botrytis</span><b>7,8 %</b></div>
+        <div class="pista"><i style="width:78%;background:var(--rojo)"></i></div>
+        <p class="nivel">Sobre el umbral</p>
+      </div>
+      <div class="fila">
+        <div class="linea"><span>Bloque 4, Oídio</span><b>3,5 %</b></div>
+        <div class="pista"><i style="width:35%;background:var(--ambar)"></i></div>
+        <p class="nivel">Desde la mitad del umbral</p>
+      </div>
+      <div class="fila">
+        <div class="linea"><span>Bloque 5, Mildiu</span><b>0,8 %</b></div>
+        <div class="pista"><i style="width:8%;background:#7b8ea3"></i></div>
+        <p class="nivel">Bajo</p>
+      </div>
+
+      <div class="operadores">
+        <p><strong>14 de 18</strong> operadores con registros hoy</p>
+        <p class="faltan">Sin registros: OP 3, OP 9, OP 15, OP 17</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="seccion">
+    <div class="wrap">
+      <h2>Lo que cuesta llevar la finca en papel</h2>
+      <p class="intro">Cada registro que se pierde o se olvida es información que no vuelve.</p>
+      <div class="tres">
+        <div>
+          <h3>Cortes y horas en papel</h3>
+          <p>Se olvidan operadores y los rendimientos se calculan a mano al final del día.</p>
+        </div>
+        <div>
+          <h3>Poca visibilidad</h3>
+          <p>No sabes cuánto lleva cada bloque o variedad hasta que se cierra el corte.</p>
+        </div>
+        <div>
+          <h3>Plagas detectadas tarde</h3>
+          <p>Los monitoreos viven en cuadernos y no se comparan de una semana a otra.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="modulos">
+    <div class="wrap">
+      <h2>Todo lo de la finca en un solo lugar</h2>
+      <p class="intro">Módulos que ya se usan en campo. Cada persona ve solo los que necesita.</p>
+      <ul class="mods">
+        <li><strong>Registro de cortes</strong><span>Bloque, variedad y operador con un toque.</span></li>
+        <li><strong>Rendimiento por operador</strong><span>Horas, metas y aviso de quién falta por registrar.</span></li>
+        <li><strong>Monitoreo y reportes</strong><span>Incidencia por bloque, umbrales y tendencia semanal.</span></li>
+        <li><strong>Fitosanitario</strong><span>Aplicaciones registradas y trazables.</span></li>
+        <li><strong>Riego y nutrición</strong><span>Registro hídrico por bloque.</span></li>
+        <li><strong>Podas y conteo fenológico</strong><span>Seguimiento del cultivo en el tiempo.</span></li>
+        <li><strong>Inventario y proveedores</strong><span>Bodega, entradas, salidas y costos.</span></li>
+        <li><strong>Viajes y cierre del día</strong><span>Del corte al despacho, con el día cerrado.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="campo oscuro">
+    <div class="wrap">
+      <h2>Hecho para trabajar en el campo</h2>
+      <div class="tres">
+        <div>
+          <h3>Funciona sin señal</h3>
+          <p>Los registros se guardan en el teléfono y se envían solos cuando vuelve la conexión.</p>
+        </div>
+        <div>
+          <h3>Se instala como app</h3>
+          <p>Se abre desde el ícono del celular, sin pasar por una tienda de aplicaciones.</p>
+        </div>
+        <div>
+          <h3>Cada quien ve lo suyo</h3>
+          <p>Perfiles de administrador, jefe y cochero, con permisos distintos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="preguntas">
+    <div class="wrap">
+      <h2>Preguntas frecuentes</h2>
+      <div class="faq">
+        <details>
+          <summary>¿Funciona sin internet?</summary>
+          <p>Sí. Los cortes y demás registros se guardan en el teléfono y se envían solos cuando vuelve la señal.</p>
+        </details>
+        <details>
+          <summary>¿Hay que instalar algo?</summary>
+          <p>No desde una tienda de apps. Se abre en el navegador del celular y se puede agregar a la pantalla de inicio como una app.</p>
+        </details>
+        <details>
+          <summary>¿Se adapta a mis bloques, variedades y operadores?</summary>
+          <p>Sí. Las fincas, los bloques, las variedades y los operadores se configuran dentro del sistema.</p>
+        </details>
+        <details>
+          <summary>¿Quién puede ver cada cosa?</summary>
+          <p>Cada usuario tiene un perfil (administrador, jefe o cochero) y solo ve los módulos que le corresponden.</p>
+        </details>
+        <details>
+          <summary>¿Dónde se guardan los datos?</summary>
+          <p>En la nube de Google (Firebase), con inicio de sesión para cada usuario.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contacto" id="contacto">
+    <div class="wrap">
+      <h2>Mira el sistema funcionando en tu finca</h2>
+      <p class="intro" style="margin-top:12px;font-size:1.1rem;color:var(--suave);max-width:38rem">Agenda una demostración y te mostramos cómo se adapta a tus bloques, variedades y operadores.</p>
+      <div class="acciones">
+        <a class="btn btn-verde" data-wa href="#contacto">Escribir por WhatsApp</a>
+        <a class="btn btn-linea-claro" data-correo href="#contacto">Escribir por correo</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie oscuro">
+  <div class="wrap">
+    <a class="logo" href="#inicio">HAC-Tech<span>Agro</span></a>
+    <p>Soluciones tecnológicas para una agricultura más eficiente</p>
+  </div>
+</footer>
+
+<script>
+/* EDITAR AQUÍ: tus datos de contacto. WhatsApp con código de país y sin signos (Ecuador = 593). */
+var CONTACTO = {
+  whatsapp: '096 841 7444',
+  correo: 'alehenry542@gmail.com',
+  mensaje: 'Hola, quiero una demostración del sistema HAC-TechAgro.'
+};
+document.querySelectorAll('[data-wa]').forEach(function (a) {
+  a.href = 'https://wa.me/' + CONTACTO.whatsapp + '?text=' + encodeURIComponent(CONTACTO.mensaje);
+});
+document.querySelectorAll('[data-correo]').forEach(function (a) {
+  a.href = 'mailto:' + CONTACTO.correo + '?subject=' + encodeURIComponent('Demostración HAC-TechAgro');
+});
+</script>
+</body>
+</html>
