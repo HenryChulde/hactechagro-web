@@ -132,6 +132,9 @@ p{margin:0}
   .reporte .fila{margin-top:26px}
   .pista{height:14px}
 }
+.vista.movil{max-width:320px}
+.portada-login{display:block;width:100%;max-width:360px;height:auto;justify-self:center;border-radius:14px}
+@media (min-width:1200px){.portada-login{max-width:420px;max-height:72vh;width:auto}.hero h1{font-size:clamp(3.2rem,4.2vw,4.6rem)}}
 </style>
 </head>
 <body>
@@ -159,31 +162,7 @@ p{margin:0}
       <ul class="datos"><li>Funciona sin señal</li><li>Se instala sin tienda de apps</li><li>Perfiles por usuario</li></ul>
     </div>
 
-    <div class="reporte" role="img" aria-label="Ejemplo de reporte: incidencia por bloque y operadores con registros del día">
-      <h2>Incidencia por bloque, esta semana</h2>
-      <p class="nota">Datos de ejemplo. Umbral de 5 %.</p>
-
-      <div class="fila">
-        <div class="linea"><span>Bloque 1, Botrytis</span><b>7,8 %</b></div>
-        <div class="pista"><i style="width:78%;background:var(--rojo)"></i></div>
-        <p class="nivel">Sobre el umbral</p>
-      </div>
-      <div class="fila">
-        <div class="linea"><span>Bloque 4, Oídio</span><b>3,5 %</b></div>
-        <div class="pista"><i style="width:35%;background:var(--ambar)"></i></div>
-        <p class="nivel">Desde la mitad del umbral</p>
-      </div>
-      <div class="fila">
-        <div class="linea"><span>Bloque 5, Mildiu</span><b>0,8 %</b></div>
-        <div class="pista"><i style="width:8%;background:#7b8ea3"></i></div>
-        <p class="nivel">Bajo</p>
-      </div>
-
-      <div class="operadores">
-        <p><strong>14 de 18</strong> operadores con registros hoy</p>
-        <p class="faltan">Sin registros: OP 3, OP 9, OP 15, OP 17</p>
-      </div>
-    </div>
+    <img class="portada-login" src="demo-login.png" width="266" height="450" alt="Pantalla de inicio de sesión de HAC-TechAgro">
   </div>
 </header>
 
@@ -246,6 +225,14 @@ p{margin:0}
         <details>
           <summary>Registros por operador</summary>
           <a class="vista" href="demo-operadores.png" target="_blank" rel="noopener"><img src="demo-operadores.png" alt="Registros por operador" loading="lazy"></a>
+        </details>
+        <details>
+          <summary>Monitoreo de la planta desde el celular</summary>
+          <a class="vista movil" href="demo-monitoreo.png" target="_blank" rel="noopener"><img src="demo-monitoreo.png" alt="Monitoreo de la planta desde el celular" loading="lazy"></a>
+        </details>
+        <details>
+          <summary>Selección de camas</summary>
+          <a class="vista movil" href="demo-camas.png" target="_blank" rel="noopener"><img src="demo-camas.png" alt="Selección de camas" loading="lazy"></a>
         </details>
         <details>
           <summary>Aplicaciones fitosanitarias</summary>
