@@ -108,6 +108,14 @@ p{margin:0}
 .datos{display:flex;flex-wrap:wrap;gap:8px 28px;margin:26px 0 0;padding-left:18px;color:#c9d3df;font-size:.95rem}
 .datos li::marker{color:var(--menta)}
 @media (max-width:400px){.logo{font-size:1.15rem}}
+.wrap{max-width:1500px;padding-left:clamp(24px,5vw,80px);padding-right:clamp(24px,5vw,80px)}
+@media (min-width:960px){
+  body>header{min-height:100vh;display:flex;flex-direction:column}
+  .barra,.hero{width:100%}
+  .hero{flex:1;align-content:center}
+  .reporte{max-width:600px;justify-self:end;padding:32px}
+}
+@media (min-width:1300px){.hero h1{font-size:4.2rem}}
 </style>
 </head>
 <body>
