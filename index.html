@@ -101,9 +101,9 @@ p{margin:0}
   .nav a.enlace,.nav .btn{display:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.vista{margin:32px 0 0}
+.galeria{max-width:none}
+.vista{display:block;padding-bottom:18px}
 .vista img{display:block;width:100%;height:auto;border:1px solid var(--linea);border-radius:10px}
-.vista figcaption{margin-top:8px;color:var(--suave)}
 </style>
 </head>
 <body>
@@ -199,13 +199,33 @@ p{margin:0}
   <section class="seccion" id="sistema">
     <div class="wrap">
       <h2>Así se ve el sistema</h2>
-      <p class="intro">Pantallas con datos de ejemplo. Toca una imagen para ampliarla.</p>
-      <figure class="vista"><a href="demo-modulos.png"><img src="demo-modulos.png" alt="Menú de módulos del sistema: cosecha, cultivo, bodega y administración" loading="lazy"></a><figcaption>Todos los módulos: cosecha, cultivo, bodega y administración</figcaption></figure>
-      <figure class="vista"><a href="demo-panel.png"><img src="demo-panel.png" alt="Resumen del día y estado de los cortes" loading="lazy"></a><figcaption>Resumen del día y estado de los cortes</figcaption></figure>
-      <figure class="vista"><a href="demo-corte.png"><img src="demo-corte.png" alt="Registro de corte por finca, bloque y variedad" loading="lazy"></a><figcaption>Registro de corte por finca, bloque y variedad</figcaption></figure>
-      <figure class="vista"><a href="demo-operadores.png"><img src="demo-operadores.png" alt="Registros por operador y quién falta" loading="lazy"></a><figcaption>Registros por operador y quién falta</figcaption></figure>
-      <figure class="vista"><a href="demo-fitosanitario.png"><img src="demo-fitosanitario.png" alt="Aplicaciones fitosanitarias por finca y fecha" loading="lazy"></a><figcaption>Aplicaciones fitosanitarias por finca y fecha</figcaption></figure>
-      <figure class="vista"><a href="demo-recomendaciones.png"><img src="demo-recomendaciones.png" alt="Recomendaciones según el monitoreo" loading="lazy"></a><figcaption>Recomendaciones según el monitoreo</figcaption></figure>
+      <p class="intro">Pantallas con datos de ejemplo. Toca un título para ver la pantalla y la imagen para ampliarla.</p>
+      <div class="faq galeria">
+        <details>
+          <summary>Panel principal de HAC-TechAgro</summary>
+          <a class="vista" href="demo-panel.png" target="_blank" rel="noopener"><img src="demo-panel.png" alt="Panel principal de HAC-TechAgro" loading="lazy"></a>
+        </details>
+        <details>
+          <summary>Todos los módulos</summary>
+          <a class="vista" href="demo-modulos.png" target="_blank" rel="noopener"><img src="demo-modulos.png" alt="Todos los módulos" loading="lazy"></a>
+        </details>
+        <details>
+          <summary>Registro de corte</summary>
+          <a class="vista" href="demo-corte.png" target="_blank" rel="noopener"><img src="demo-corte.png" alt="Registro de corte" loading="lazy"></a>
+        </details>
+        <details>
+          <summary>Registros por operador</summary>
+          <a class="vista" href="demo-operadores.png" target="_blank" rel="noopener"><img src="demo-operadores.png" alt="Registros por operador" loading="lazy"></a>
+        </details>
+        <details>
+          <summary>Aplicaciones fitosanitarias</summary>
+          <a class="vista" href="demo-fitosanitario.png" target="_blank" rel="noopener"><img src="demo-fitosanitario.png" alt="Aplicaciones fitosanitarias" loading="lazy"></a>
+        </details>
+        <details>
+          <summary>Recomendaciones según el monitoreo</summary>
+          <a class="vista" href="demo-recomendaciones.png" target="_blank" rel="noopener"><img src="demo-recomendaciones.png" alt="Recomendaciones según el monitoreo" loading="lazy"></a>
+        </details>
+      </div>
     </div>
   </section>
 
