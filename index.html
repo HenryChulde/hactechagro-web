@@ -101,6 +101,9 @@ p{margin:0}
   .nav a.enlace,.nav .btn{display:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.vista{margin:32px 0 0}
+.vista img{display:block;width:100%;height:auto;border:1px solid var(--linea);border-radius:10px}
+.vista figcaption{margin-top:8px;color:var(--suave)}
 </style>
 </head>
 <body>
@@ -190,6 +193,18 @@ p{margin:0}
         <li><strong>Inventario y proveedores</strong><span>Bodega, entradas, salidas y costos.</span></li>
         <li><strong>Viajes y cierre del día</strong><span>Del corte al despacho, con el día cerrado.</span></li>
       </ul>
+    </div>
+  </section>
+
+  <section class="seccion" id="sistema">
+    <div class="wrap">
+      <h2>Así se ve el sistema</h2>
+      <p class="intro">Pantallas con datos de ejemplo. Toca una imagen para ampliarla.</p>
+      <figure class="vista"><a href="demo-panel.png"><img src="demo-panel.png" alt="Resumen del día y estado de los cortes" loading="lazy"></a><figcaption>Resumen del día y estado de los cortes</figcaption></figure>
+      <figure class="vista"><a href="demo-corte.png"><img src="demo-corte.png" alt="Registro de corte por finca, bloque y variedad" loading="lazy"></a><figcaption>Registro de corte por finca, bloque y variedad</figcaption></figure>
+      <figure class="vista"><a href="demo-operadores.png"><img src="demo-operadores.png" alt="Registros por operador y quién falta" loading="lazy"></a><figcaption>Registros por operador y quién falta</figcaption></figure>
+      <figure class="vista"><a href="demo-fitosanitario.png"><img src="demo-fitosanitario.png" alt="Aplicaciones fitosanitarias por finca y fecha" loading="lazy"></a><figcaption>Aplicaciones fitosanitarias por finca y fecha</figcaption></figure>
+      <figure class="vista"><a href="demo-recomendaciones.png"><img src="demo-recomendaciones.png" alt="Recomendaciones según el monitoreo" loading="lazy"></a><figcaption>Recomendaciones según el monitoreo</figcaption></figure>
     </div>
   </section>
 
