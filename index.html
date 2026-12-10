@@ -162,7 +162,6 @@ p{margin:0}
 @media (min-width:1200px){.logo{font-size:2.4rem}}
 .tel{margin-top:20px;color:var(--suave);font-size:1.05rem}
 .tel a{font-weight:700;color:var(--navy)}
-.pie a[href^="tel"]{color:#fff;text-decoration:none}
 .grupo{margin:40px 0 14px;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;color:var(--verde)}
 .modulos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
 .modulos li{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--linea);border-radius:14px;padding:16px;transition:border-color .15s,box-shadow .15s}
@@ -172,6 +171,15 @@ p{margin:0}
 .modulos strong{display:block;font-size:1rem;line-height:1.25}
 .modulos li div>span{display:block;margin-top:2px;font-size:.9rem;line-height:1.35;color:var(--suave)}
 @media (max-width:640px){.modulos{grid-template-columns:1fr}.grupo{margin-top:32px}}
+.pie{padding:44px 0 96px}
+.pie .wrap.pie-grid{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:start;justify-content:normal}
+.pie-marca p{margin-top:12px;max-width:22rem;color:#c9d3df}
+.pie-col{display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.pie-col h3{font-size:1rem;color:#fff;margin-bottom:4px}
+.pie-col a,.pie-col span{color:#c9d3df;text-decoration:none}
+.pie-col a:hover{color:var(--menta)}
+.pie .wrap.pie-base{display:block;margin-top:40px;padding-top:20px;border-top:1px solid #2a3b55;color:#8fa3bb;font-size:.9rem}
+@media (max-width:760px){.pie .wrap.pie-grid{grid-template-columns:1fr;gap:20px}.pie-col{align-items:flex-start}}
 </style>
 </head>
 <body>
@@ -704,10 +712,18 @@ p{margin:0}
 </main>
 
 <footer class="pie oscuro">
-  <div class="wrap">
-    <a class="logo" href="#inicio"><img src="logo.png" alt="">HAC-Tech<span>Agro</span></a>
-    <p>Soluciones tecnológicas para una agricultura más eficiente · <a href="tel:+593968417444">096 841 7444</a></p>
+  <div class="wrap pie-grid">
+    <div class="pie-marca">
+      <a class="logo" href="#inicio"><img src="logo.png" alt="">HAC-Tech<span>Agro</span></a>
+      <p>Soluciones tecnológicas para una agricultura más eficiente.</p>
+    </div>
+    <div class="pie-col">
+      <a data-wa href="#contacto">WhatsApp</a>
+      <a href="tel:+593968417444">096 841 7444</a>
+      <a data-correo href="#contacto">Correo</a>
+    </div>
   </div>
+  <div class="wrap pie-base">© 2026 HAC-TechAgro · Ingeniería y Diseño · Todos los derechos reservados</div>
 </footer>
 
 <a class="btn btn-verde flotante" data-wa href="#contacto">WhatsApp</a>
