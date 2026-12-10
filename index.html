@@ -163,6 +163,15 @@ p{margin:0}
 .tel{margin-top:20px;color:var(--suave);font-size:1.05rem}
 .tel a{font-weight:700;color:var(--navy)}
 .pie a[href^="tel"]{color:#fff;text-decoration:none}
+.grupo{margin:40px 0 14px;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;color:var(--verde)}
+.modulos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.modulos li{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--linea);border-radius:14px;padding:16px;transition:border-color .15s,box-shadow .15s}
+.modulos li:hover{border-color:var(--menta);box-shadow:0 6px 18px rgba(10,22,40,.08)}
+.ico{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:#e7f4ec;color:var(--verde)}
+.ico svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.modulos strong{display:block;font-size:1rem;line-height:1.25}
+.modulos li div>span{display:block;margin-top:2px;font-size:.9rem;line-height:1.35;color:var(--suave)}
+@media (max-width:640px){.modulos{grid-template-columns:1fr}.grupo{margin-top:32px}}
 </style>
 </head>
 <body>
@@ -219,19 +228,370 @@ p{margin:0}
     <div class="wrap">
       <h2>Todo lo de la finca en un solo lugar</h2>
       <p class="intro">Módulos que ya se usan en campo. Cada persona ve solo los que necesita.</p>
-      <ul class="mods">
-        <li><strong>Registro de cortes</strong><span>Bloque, variedad y operador con un toque.</span></li>
-        <li><strong>Rendimiento por operador</strong><span>Horas, metas y aviso de quién falta por registrar.</span></li>
-        <li><strong>Monitoreo y reportes</strong><span>Incidencia por bloque, umbrales y tendencia semanal.</span></li>
-        <li><strong>Fitosanitario</strong><span>Aplicaciones registradas y trazables.</span></li>
-        <li><strong>Riego y nutrición</strong><span>Registro hídrico por bloque.</span></li>
-        <li><strong>Podas y conteo fenológico</strong><span>Seguimiento del cultivo en el tiempo.</span></li>
-        <li><strong>Inventario y proveedores</strong><span>Bodega, entradas, salidas y costos.</span></li>
-        <li><strong>Viajes y cierre del día</strong><span>Del corte al despacho, con el día cerrado.</span></li>
-              <li><strong>Productividad</strong><span>Indicadores de productividad de la cosecha.</span></li>
-        <li><strong>Información de la finca</strong><span>Porcentaje de plantas por variedad y color.</span></li>
-        <li><strong>Mantenimiento de invernaderos</strong><span>Seguimiento del mantenimiento de cada invernadero.</span></li>
-        <li><strong>Maquinaria</strong><span>Registro de la maquinaria de la finca.</span></li>
+      <h3 class="grupo">Cosecha</h3>
+      <ul class="modulos">
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="6" cy="6" r="3" />
+  <path d="M8.12 8.12 12 12" />
+  <path d="M20 4 8.12 15.88" />
+  <circle cx="6" cy="18" r="3" />
+  <path d="M14.8 14.8 20 20" />
+</svg></span><div><strong>Registrar corte</strong><span>Bloque, variedad y operador con un toque.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="10" x2="14" y1="2" y2="2" />
+  <line x1="12" x2="15" y1="14" y2="11" />
+  <circle cx="12" cy="14" r="8" />
+</svg></span><div><strong>Rendimientos</strong><span>Horas, metas y quién falta por registrar.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 21v-6" />
+  <path d="M12 21V3" />
+  <path d="M19 21V9" />
+</svg></span><div><strong>Productividad</strong><span>Indicadores de productividad de la cosecha.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M8 2v3" />
+  <path d="M16 2v3" />
+  <rect x="3" y="3" width="18" height="18" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M8 13h.01" />
+  <path d="M12 13h.01" />
+  <path d="M16 13h.01" />
+  <path d="M8 17h.01" />
+  <path d="M12 17h.01" />
+  <path d="M16 17h.01" />
+</svg></span><div><strong>Ver histórico</strong><span>Consulta los cortes anteriores.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+  <path d="M15 18H9" />
+  <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+  <circle cx="17" cy="18" r="2" />
+  <circle cx="7" cy="18" r="2" />
+</svg></span><div><strong>Viajes</strong><span>Del corte al despacho.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+  <path d="M12 11h4" />
+  <path d="M12 16h4" />
+  <path d="M8 11h.01" />
+  <path d="M8 16h.01" />
+</svg></span><div><strong>Cierre del día</strong><span>Confirma y cierra la jornada.</span></div></li>
+      </ul>
+      <h3 class="grupo">Cultivo</h3>
+      <ul class="modulos">
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</svg></span><div><strong>Monitoreo 5 % y 10 %</strong><span>Muestreos de cosecha y postcosecha.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" />
+  <path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" />
+</svg></span><div><strong>Conteo fenológico</strong><span>Estado del cultivo, cama por cama.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</svg></span><div><strong>Fitosanitario</strong><span>Aplicaciones registradas y trazables.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1" />
+  <circle cx="12" cy="8" r="2" />
+  <path d="M12 10v12" />
+  <path d="M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5" />
+  <path d="M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5" />
+</svg></span><div><strong>Podas</strong><span>Planificación y seguimiento de podas.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7" />
+</svg></span><div><strong>Riego y nutrición</strong><span>Registro hídrico por bloque.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" />
+  <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" />
+  <path d="M5 21h14" />
+</svg></span><div><strong>Monitoreo</strong><span>Incidencia de plagas por bloque.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M8 18v-1" />
+  <path d="M12 18v-6" />
+  <path d="M16 18v-3" />
+</svg></span><div><strong>Reporte de monitoreo</strong><span>Umbrales y tendencia semanal.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path d="M18 17V9" />
+  <path d="M13 17V5" />
+  <path d="M8 17v-3" />
+</svg></span><div><strong>Información de la finca</strong><span>Porcentaje de plantas por variedad y color.</span></div></li>
+      </ul>
+      <h3 class="grupo">Bodega y finca</h3>
+      <ul class="modulos">
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+  <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+  <circle cx="18" cy="20" r="2" />
+  <circle cx="8" cy="20" r="2" />
+</svg></span><div><strong>Inventario</strong><span>Bodega, entradas, salidas y costos.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 12h4" />
+  <path d="M10 8h4" />
+  <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+  <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" />
+  <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" />
+</svg></span><div><strong>Proveedores</strong><span>Directorio de proveedores y clientes.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11" />
+  <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z" />
+  <path d="M6 13h12" />
+  <path d="M6 17h12" />
+</svg></span><div><strong>Mant. invernaderos</strong><span>Seguimiento del mantenimiento.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+</svg></span><div><strong>Maquinaria</strong><span>Registro de la maquinaria.</span></div></li>
+      </ul>
+      <h3 class="grupo">Administración</h3>
+      <ul class="modulos">
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" />
+  <circle cx="12" cy="12" r="3" />
+</svg></span><div><strong>Configuración</strong><span>Fincas, bloques y variedades.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" />
+</svg></span><div><strong>Gestión de usuarios</strong><span>Perfiles y permisos por rol.</span></div></li>
+        <li><span class="ico"><svg aria-hidden="true" focusable="false"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 20h.01" />
+  <path d="M2 8.82a15 15 0 0 1 20 0" />
+  <path d="M5 12.859a10 10 0 0 1 14 0" />
+  <path d="M8.5 16.429a5 5 0 0 1 7 0" />
+</svg></span><div><strong>Diagnóstico de conexión</strong><span>Revisa que todo esté sincronizado.</span></div></li>
       </ul>
     </div>
   </section>
