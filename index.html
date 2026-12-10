@@ -198,6 +198,23 @@ p{margin:0}
 .robot{width:210px}
 .pie{border-top:1px solid #1f2f49}
 @media (max-width:760px){.robot-wrap{justify-self:center}.robot{width:160px}}
+.galeria{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.mini{display:block;width:100%;padding:0;background:#fff;border:1px solid var(--linea);border-radius:14px;overflow:hidden;cursor:zoom-in;font:inherit;text-align:left;transition:box-shadow .15s,border-color .15s,transform .15s}
+.mini:hover{border-color:var(--menta);box-shadow:0 8px 22px rgba(10,22,40,.12);transform:translateY(-2px)}
+.mini img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.mini span{display:block;padding:12px 14px;font-weight:700;font-size:.95rem;color:var(--tinta)}
+.visor{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:rgba(5,10,20,.96);padding:24px}
+.visor[hidden]{display:none}
+.visor figure{margin:0;max-width:min(1100px,86vw);max-height:92vh;text-align:center}
+.visor img{max-width:100%;max-height:82vh;border-radius:10px;background:#fff}
+.visor figcaption{margin-top:10px;color:#c9d3df;font-size:.95rem}
+.v-cerrar,.v-nav{position:absolute;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;line-height:1;font:inherit}
+.v-cerrar{top:16px;right:16px;width:44px;height:44px;font-size:28px}
+.v-nav{top:50%;width:52px;height:52px;margin-top:-26px;font-size:36px}
+.v-prev{left:16px}.v-next{right:16px}
+.v-cerrar:hover,.v-nav:hover{background:rgba(255,255,255,.28)}
+@media (max-width:900px){.galeria{grid-template-columns:repeat(2,1fr);gap:14px}}
+@media (max-width:520px){.v-nav{top:auto;bottom:18px;margin:0}.v-prev{left:calc(50% - 64px)}.v-next{right:calc(50% - 64px)}.visor figure{max-width:94vw}}
 </style>
 </head>
 <body>
@@ -625,46 +642,18 @@ p{margin:0}
   <section class="seccion" id="sistema">
     <div class="wrap">
       <h2>Así se ve el sistema</h2>
-      <p class="intro">Pantallas con datos de ejemplo. Toca un título para ver la pantalla y la imagen para ampliarla.</p>
-      <div class="faq galeria">
-        <details>
-          <summary>Panel principal de HAC-TechAgro</summary>
-          <a class="vista" href="demo-panel.png" target="_blank" rel="noopener"><img src="demo-panel.png" alt="Panel principal de HAC-TechAgro" loading="lazy"></a>
-        </details>
-        <details>
-          <summary>Todos los módulos</summary>
-          <a class="vista" href="demo-modulos.png" target="_blank" rel="noopener"><img src="demo-modulos.png" alt="Todos los módulos" loading="lazy"></a>
-        </details>
-        <details>
-          <summary>Información de la finca</summary>
-          <a class="vista" href="demo-informacion-finca.png" target="_blank" rel="noopener"><img src="demo-informacion-finca.png" alt="Información de la finca: resumen y porcentajes por color" loading="lazy"></a>
-          <a class="vista" href="demo-informacion-color.png" target="_blank" rel="noopener"><img src="demo-informacion-color.png" alt="Porcentaje de plantas por color" loading="lazy"></a>
-        </details>
-        <details>
-          <summary>Registro de corte</summary>
-          <a class="vista" href="demo-corte.png" target="_blank" rel="noopener"><img src="demo-corte.png" alt="Registro de corte" loading="lazy"></a>
-        </details>
-        <details>
-          <summary>Registros por operador</summary>
-          <a class="vista" href="demo-operadores.png" target="_blank" rel="noopener"><img src="demo-operadores.png" alt="Registros por operador" loading="lazy"></a>
-        </details>
-        <details>
-          <summary>Monitoreo de la planta desde el celular</summary>
-          <a class="vista movil" href="demo-monitoreo.png" target="_blank" rel="noopener"><img src="demo-monitoreo.png" alt="Monitoreo de la planta desde el celular" loading="lazy"></a>
-        </details>
-        <details>
-          <summary>Selección de camas</summary>
-          <a class="vista movil" href="demo-camas.png" target="_blank" rel="noopener"><img src="demo-camas.png" alt="Selección de camas" loading="lazy"></a>
-        </details>
-        <details>
-          <summary>Aplicaciones fitosanitarias</summary>
-          <a class="vista" href="demo-fitosanitario.png" target="_blank" rel="noopener"><img src="demo-fitosanitario.png" alt="Aplicaciones fitosanitarias" loading="lazy"></a>
-        </details>
-        <details>
-          <summary>Recomendaciones según el monitoreo</summary>
-          <a class="vista" href="demo-recomendaciones.png" target="_blank" rel="noopener"><img src="demo-recomendaciones.png" alt="Recomendaciones según el monitoreo" loading="lazy"></a>
-        </details>
-      </div>
+      <p class="intro">Pantallas con datos de ejemplo. Toca una pantalla para verla en grande.</p>
+      <ul class="galeria">
+        <li><button type="button" class="mini" data-i="0"><img src="thumb-panel.jpg" alt="Panel principal" width="640" height="480" loading="lazy"><span>Panel principal</span></button></li>
+        <li><button type="button" class="mini" data-i="1"><img src="thumb-informacion-finca.jpg" alt="Información de la finca" width="640" height="480" loading="lazy"><span>Información de la finca</span></button></li>
+        <li><button type="button" class="mini" data-i="2"><img src="thumb-informacion-color.jpg" alt="Plantas por color" width="640" height="480" loading="lazy"><span>Plantas por color</span></button></li>
+        <li><button type="button" class="mini" data-i="3"><img src="thumb-corte.jpg" alt="Registro de corte" width="640" height="480" loading="lazy"><span>Registro de corte</span></button></li>
+        <li><button type="button" class="mini" data-i="4"><img src="thumb-operadores.jpg" alt="Registros por operador" width="640" height="480" loading="lazy"><span>Registros por operador</span></button></li>
+        <li><button type="button" class="mini" data-i="5"><img src="thumb-monitoreo.jpg" alt="Monitoreo de la planta" width="640" height="480" loading="lazy"><span>Monitoreo de la planta</span></button></li>
+        <li><button type="button" class="mini" data-i="6"><img src="thumb-camas.jpg" alt="Selección de camas" width="640" height="480" loading="lazy"><span>Selección de camas</span></button></li>
+        <li><button type="button" class="mini" data-i="7"><img src="thumb-fitosanitario.jpg" alt="Aplicaciones fitosanitarias" width="640" height="480" loading="lazy"><span>Aplicaciones fitosanitarias</span></button></li>
+        <li><button type="button" class="mini" data-i="8"><img src="thumb-recomendaciones.jpg" alt="Recomendaciones" width="640" height="480" loading="lazy"><span>Recomendaciones</span></button></li>
+      </ul>
     </div>
   </section>
 
@@ -782,7 +771,28 @@ p{margin:0}
 
 <a class="btn btn-verde flotante" data-wa href="#contacto">WhatsApp</a>
 
+  <div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Pantallas del sistema" hidden>
+    <button type="button" class="v-cerrar" aria-label="Cerrar">×</button>
+    <button type="button" class="v-nav v-prev" aria-label="Anterior">‹</button>
+    <figure><img id="v-img" alt=""><figcaption id="v-cap"></figcaption></figure>
+    <button type="button" class="v-nav v-next" aria-label="Siguiente">›</button>
+  </div>
 <script>
+(function(){
+  var DATOS=[["demo-panel.png","Panel principal"],["demo-informacion-finca.png","Información de la finca"],["demo-informacion-color.png","Plantas por color"],["demo-corte.png","Registro de corte"],["demo-operadores.png","Registros por operador"],["demo-monitoreo.png","Monitoreo de la planta"],["demo-camas.png","Selección de camas"],["demo-fitosanitario.png","Aplicaciones fitosanitarias"],["demo-recomendaciones.png","Recomendaciones"]];
+  var visor=document.getElementById('visor'),img=document.getElementById('v-img'),cap=document.getElementById('v-cap'),i=0,previo=null;
+  function ver(n){i=(n+DATOS.length)%DATOS.length;img.src=DATOS[i][0];img.alt=DATOS[i][1];cap.textContent=DATOS[i][1]+'  ·  '+(i+1)+' / '+DATOS.length;}
+  function abrir(n){previo=document.activeElement;ver(n);visor.hidden=false;document.body.style.overflow='hidden';visor.querySelector('.v-cerrar').focus();}
+  function cerrar(){visor.hidden=true;document.body.style.overflow='';if(previo)previo.focus();}
+  document.querySelectorAll('.mini').forEach(function(b){b.addEventListener('click',function(){abrir(+b.dataset.i);});});
+  visor.querySelector('.v-cerrar').addEventListener('click',cerrar);
+  visor.querySelector('.v-prev').addEventListener('click',function(){ver(i-1);});
+  visor.querySelector('.v-next').addEventListener('click',function(){ver(i+1);});
+  visor.addEventListener('click',function(e){if(e.target===visor||e.target.tagName==='FIGURE')cerrar();});
+  document.addEventListener('keydown',function(e){if(visor.hidden)return;if(e.key==='Escape')cerrar();if(e.key==='ArrowLeft')ver(i-1);if(e.key==='ArrowRight')ver(i+1);});
+})();
+</script>
+["demo-panel.png","Panel principal"],["demo-informacion-finca.png","Información de la finca"],["demo-informacion-color.png","Plantas por color"],["demo-corte.png","Registro de corte"],["demo-operadores.png","Registros por operador"],["demo-monitoreo.png","Monitoreo de la planta"],["demo-camas.png","Selección de camas"],["demo-fitosanitario.png","Aplicaciones fitosanitarias"],["demo-recomendaciones.png","Recomendaciones"]]<script>
 /* EDITAR AQUÍ: tus datos de contacto. WhatsApp con código de país y sin signos (Ecuador = 593). */
 var CONTACTO = {
   whatsapp: '593968417444',
