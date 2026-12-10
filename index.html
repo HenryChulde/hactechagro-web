@@ -180,6 +180,24 @@ p{margin:0}
 .pie-col a:hover{color:var(--menta)}
 .pie .wrap.pie-base{display:block;margin-top:40px;padding-top:20px;border-top:1px solid #2a3b55;color:#8fa3bb;font-size:.9rem}
 @media (max-width:760px){.pie .wrap.pie-grid{grid-template-columns:1fr;gap:20px}.pie-col{align-items:flex-start}}
+.contacto-grid{display:grid;grid-template-columns:1fr auto;gap:56px;align-items:center}
+.robot-card{background:var(--navy);border-radius:24px;padding:28px 32px}
+.robot{display:block;width:230px;height:auto}
+.robot{animation:flota 4s ease-in-out infinite}
+@keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (max-width:760px){.contacto-grid{grid-template-columns:1fr;gap:32px}.robot-card{justify-self:start}.robot{width:170px}}
+@media (prefers-reduced-motion:reduce){.robot{animation:none}}
+.contacto h2{color:#fff}
+.contacto .intro{margin-top:12px;font-size:1.1rem;color:#c9d3df;max-width:38rem}
+.contacto .tel{color:#c9d3df}
+.contacto .tel a{color:#fff}
+.robot-wrap{display:flex;flex-direction:column;align-items:center;gap:18px}
+.robot-card{display:none}
+.burbuja{position:relative;margin:0;padding:12px 18px;background:#fff;color:var(--navy);border-radius:16px;font-weight:700;font-size:.95rem;text-align:center;max-width:220px}
+.burbuja::after{content:"";position:absolute;left:50%;bottom:-9px;width:18px;height:18px;background:#fff;transform:translateX(-50%) rotate(45deg);border-radius:3px}
+.robot{width:210px}
+.pie{border-top:1px solid #1f2f49}
+@media (max-width:760px){.robot-wrap{justify-self:center}.robot{width:160px}}
 </style>
 </head>
 <body>
@@ -698,15 +716,51 @@ p{margin:0}
     </div>
   </section>
 
-  <section class="contacto" id="contacto">
-    <div class="wrap">
+  <section class="contacto oscuro" id="contacto">
+    <div class="wrap contacto-grid">
+      <div class="contacto-texto">
       <h2>Mira el sistema funcionando en tu finca</h2>
-      <p class="intro" style="margin-top:12px;font-size:1.1rem;color:var(--suave);max-width:38rem">Agenda una demostración y te mostramos cómo se adapta a tus bloques, variedades y operadores.</p>
+      <p class="intro">Agenda una demostración y te mostramos cómo se adapta a tus bloques, variedades y operadores.</p>
       <div class="acciones">
-        <a class="btn btn-verde" data-wa href="#contacto">Escribir por WhatsApp</a>
-        <a class="btn btn-linea-claro" data-correo href="#contacto">Escribir por correo</a>
+        <a class="btn btn-menta" data-wa href="#contacto">Escribir por WhatsApp</a>
+        <a class="btn btn-linea" data-correo href="#contacto">Escribir por correo</a>
       </div>
       <p class="tel">O llama al <a href="tel:+593968417444">096 841 7444</a></p>
+    </div>
+      <div class="robot-wrap"><p class="burbuja">¡Hola! Te muestro cómo funciona.</p><svg class="robot" viewBox="60 56 392 366" role="img" aria-label="Asistente de HAC-TechAgro">
+      <defs>
+        <linearGradient id="rr-head" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" /><stop offset="0.55" stop-color="#eef4f1" /><stop offset="1" stop-color="#bfd3c9" /></linearGradient>
+        <linearGradient id="rr-screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4d43" /><stop offset="0.5" stop-color="#0c2b25" /><stop offset="1" stop-color="#04120f" /></linearGradient>
+        <linearGradient id="rr-cup" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43c57b" /><stop offset="1" stop-color="#136b45" /></linearGradient>
+        <linearGradient id="rr-leafA" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3fa34d" /><stop offset="1" stop-color="#b2ee66" /></linearGradient>
+        <linearGradient id="rr-leafB" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0f6b4a" /><stop offset="1" stop-color="#3dbb72" /></linearGradient>
+        <linearGradient id="rr-stem" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5bbf55" /><stop offset="1" stop-color="#2e8b3e" /></linearGradient>
+        <clipPath id="rr-corte"><rect x="60" y="56" width="392" height="338" /></clipPath>
+      </defs>
+      <g clip-path="url(#rr-corte)">
+        <rect x="78" y="260" width="52" height="100" rx="24" fill="url(#rr-cup)" />
+        <rect x="382" y="260" width="52" height="100" rx="24" fill="url(#rr-cup)" />
+        <circle cx="98" cy="310" r="15" fill="#0b2f27" stroke="#2de0d0" stroke-width="6" />
+        <circle cx="414" cy="310" r="15" fill="#0b2f27" stroke="#2de0d0" stroke-width="6" />
+        <path d="M256 204 C256 184 258 172 263 156" stroke="url(#rr-stem)" stroke-width="14" stroke-linecap="round" fill="none" />
+        <path d="M258 168 C256 118 206 92 146 104 C142 152 192 184 258 168 Z" fill="url(#rr-leafB)" />
+        <path d="M262 162 C258 100 318 66 390 78 C394 142 338 186 262 162 Z" fill="url(#rr-leafA)" />
+        <path d="M270 158 Q322 122 376 92" stroke="#2e8b3e" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.55" />
+        <rect x="112" y="198" width="288" height="222" rx="98" fill="url(#rr-head)" />
+        <rect x="112" y="198" width="288" height="222" rx="98" fill="none" stroke="#a9c2b6" stroke-width="2" />
+        <path d="M146 250 Q172 214 232 206" stroke="#ffffff" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.9" />
+        <rect x="140" y="226" width="232" height="160" rx="72" fill="url(#rr-screen)" />
+        <g class="ojos-felices">
+          <path d="M182 308 Q206 274 230 308" stroke="#2de0d0" stroke-width="28" stroke-linecap="round" fill="none" opacity="0.22" />
+          <path d="M282 308 Q306 274 330 308" stroke="#2de0d0" stroke-width="28" stroke-linecap="round" fill="none" opacity="0.22" />
+          <path d="M182 308 Q206 274 230 308" stroke="#4df5e5" stroke-width="14" stroke-linecap="round" fill="none" />
+          <path d="M282 308 Q306 274 330 308" stroke="#4df5e5" stroke-width="14" stroke-linecap="round" fill="none" />
+        </g>
+        <path d="M230 338 Q256 362 282 338" stroke="#4df5e5" stroke-width="12" stroke-linecap="round" fill="none" />
+      </g>
+      <g><rect x="104" y="378" width="68" height="38" rx="19" fill="url(#rr-head)" stroke="#a9c2b6" stroke-width="2" /><path d="M127 392 V410 M149 392 V410" stroke="#a9c2b6" stroke-width="3" stroke-linecap="round" fill="none" /><rect x="126" y="378" width="24" height="8" rx="4" fill="#2e9e5b" /></g>
+      <g><rect x="340" y="378" width="68" height="38" rx="19" fill="url(#rr-head)" stroke="#a9c2b6" stroke-width="2" /><path d="M363 392 V410 M385 392 V410" stroke="#a9c2b6" stroke-width="3" stroke-linecap="round" fill="none" /><rect x="362" y="378" width="24" height="8" rx="4" fill="#2e9e5b" /></g>
+</svg></div>
     </div>
   </section>
 </main>
