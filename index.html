@@ -228,11 +228,41 @@ p{margin:0}
 @media (prefers-reduced-motion:reduce){.wa-flotante::before{animation:none}.wa-flotante{transition:none}}
 @media (min-width:900px){.celular{width:min(340px,40vh);padding:10px}}
 @media (max-width:640px){.celular{padding:10px;width:min(280px,82%)}}
+.pildora{display:inline-block;margin:0 0 20px;padding:6px 14px;border:1px solid #1f5a40;background:rgba(70,195,123,.12);color:var(--menta);border-radius:999px;font-size:.9rem;font-weight:500}
+.nota-hero{margin-top:14px;color:#8fa3bb;font-size:.95rem}
+.vermod{display:inline-block;margin-top:12px;font-weight:700;font-size:.95rem;color:var(--verde);text-decoration:none}
+.vermod:hover{text-decoration:underline}
+.config-card{max-width:760px;margin:0 auto;background:var(--navy);color:#fff;border-radius:20px;padding:36px 40px;border:1px solid #1f2f49}
+.eyebrow{margin:0 0 6px;color:var(--menta);font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.config-card h2{color:#fff}
+.config-card ul{list-style:none;margin:22px 0 0;padding:20px 0 0;border-top:1px solid #1f2f49;display:grid;gap:14px}
+.config-card li{position:relative;padding-left:30px;color:#c9d3df;line-height:1.5}
+.config-card li::before{content:"✓";position:absolute;left:0;top:0;color:var(--menta);font-weight:700}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.filtro{font:inherit;font-weight:700;font-size:.92rem;padding:9px 16px;border-radius:999px;border:1px solid var(--linea);background:#fff;color:var(--tinta);cursor:pointer}
+.filtro:hover{border-color:var(--menta)}
+.filtro.activo{background:var(--navy);color:#fff;border-color:var(--navy)}
+.galeria{margin-top:20px}
+.galeria li[hidden]{display:none}
+.mini span{padding-bottom:2px}
+.mini small{display:block;padding:0 14px 14px;color:var(--suave);font-size:.85rem;line-height:1.35}
+.btn-demo{padding:10px 18px;font-size:.95rem}
+@media (min-width:900px){
+  .topbar{position:sticky;top:0;z-index:30;background:var(--navy);border-bottom:1px solid #1f2f49;transition:box-shadow .2s}
+  .topbar .barra{transition:padding .2s}
+  .topbar .logo{transition:font-size .2s}
+  .topbar.compacto{box-shadow:0 6px 18px rgba(0,0,0,.35)}
+  .topbar.compacto .barra{padding-top:10px;padding-bottom:10px}
+  .topbar.compacto .logo{font-size:1.5rem}
+  body>header{min-height:calc(100vh - 100px)}
+  html{scroll-padding-top:84px}
+}
+@media (max-width:640px){.config-card{padding:28px 22px}.nav .btn-demo{display:none}}
 </style>
 </head>
 <body>
 
-<header class="oscuro">
+<div class="oscuro topbar" id="topbar">
   <div class="wrap barra">
     <a class="logo" href="#inicio"><img src="logo.png" alt="">HAC-Tech<span>Agro</span></a>
     <nav class="nav" aria-label="Principal">
@@ -240,11 +270,15 @@ p{margin:0}
       <a class="enlace" href="#sistema">El sistema</a>
       <a class="enlace" href="#preguntas">Preguntas</a>
       <a class="enlace" href="#contacto">Contacto</a>
+      <a class="btn btn-menta btn-demo" href="#contacto">Pedir demo</a>
     </nav>
   </div>
+</div>
 
+<header class="oscuro">
   <div class="wrap hero" id="inicio">
     <div>
+      <p class="pildora">Trazabilidad agrícola en fincas e invernaderos</p>
       <h1>Cada corte, cada operador y cada plaga en un solo sistema</h1>
       <p class="sub">Registra la cosecha, mide el rendimiento de cada operador y vigila plagas y enfermedades desde el celular. Funciona aunque se vaya la señal.</p>
       <div class="acciones">
@@ -252,6 +286,7 @@ p{margin:0}
         <a class="btn btn-linea" href="#sistema">Ver el sistema</a>
       </div>
       <ul class="datos"><li>Funciona sin señal</li><li>Se instala sin tienda de apps</li><li>Perfiles por usuario</li></ul>
+      <p class="nota-hero">Adaptado a tus bloques, camas, variedades y turnos de campo.</p>
     </div>
 
     <div class="celular"><img src="demo-login.png" alt="Inicio de sesión de HAC-TechAgro en un celular"></div>
@@ -267,14 +302,17 @@ p{margin:0}
         <div>
           <h3>Cortes y horas en papel</h3>
           <p>Se olvidan operadores y los rendimientos se calculan a mano al final del día.</p>
+          <a class="vermod" href="#modulos">Ver módulo Cosecha →</a>
         </div>
         <div>
           <h3>Poca visibilidad</h3>
           <p>No sabes cuánto lleva cada bloque o variedad hasta que se cierra el corte.</p>
+          <a class="vermod" href="#modulos">Ver módulo Reportes →</a>
         </div>
         <div>
           <h3>Plagas detectadas tarde</h3>
           <p>Los monitoreos viven en cuadernos y no se comparan de una semana a otra.</p>
+          <a class="vermod" href="#modulos">Ver módulos Monitoreo y Fitosanitario →</a>
         </div>
       </div>
     </div>
@@ -422,16 +460,21 @@ p{margin:0}
     <div class="wrap">
       <h2>Así se ve el sistema</h2>
       <p class="intro">Pantallas con datos de ejemplo. Toca una pantalla para verla en grande.</p>
+      <div class="filtros" role="group" aria-label="Filtrar pantallas">
+        <button type="button" class="filtro activo" data-f="todas">Todas (9)</button>
+        <button type="button" class="filtro" data-f="c">Cosecha y finca (5)</button>
+        <button type="button" class="filtro" data-f="m">Monitoreo y sanidad (4)</button>
+      </div>
       <ul class="galeria">
-        <li><button type="button" class="mini" data-i="0"><img src="thumb-panel.jpg" alt="Panel principal" width="640" height="480" loading="lazy"><span>Panel principal</span></button></li>
-        <li><button type="button" class="mini" data-i="1"><img src="thumb-informacion-finca.jpg" alt="Información de la finca" width="640" height="480" loading="lazy"><span>Información de la finca</span></button></li>
-        <li><button type="button" class="mini" data-i="2"><img src="thumb-informacion-color.jpg" alt="Plantas por color" width="640" height="480" loading="lazy"><span>Plantas por color</span></button></li>
-        <li><button type="button" class="mini" data-i="3"><img src="thumb-corte.jpg" alt="Registro de corte" width="640" height="480" loading="lazy"><span>Registro de corte</span></button></li>
-        <li><button type="button" class="mini" data-i="4"><img src="thumb-operadores.jpg" alt="Registros por operador" width="640" height="480" loading="lazy"><span>Registros por operador</span></button></li>
-        <li><button type="button" class="mini" data-i="5"><img src="thumb-monitoreo.jpg" alt="Monitoreo de la planta" width="640" height="480" loading="lazy"><span>Monitoreo de la planta</span></button></li>
-        <li><button type="button" class="mini" data-i="6"><img src="thumb-camas.jpg" alt="Selección de camas" width="640" height="480" loading="lazy"><span>Selección de camas</span></button></li>
-        <li><button type="button" class="mini" data-i="7"><img src="thumb-fitosanitario.jpg" alt="Aplicaciones fitosanitarias" width="640" height="480" loading="lazy"><span>Aplicaciones fitosanitarias</span></button></li>
-        <li><button type="button" class="mini" data-i="8"><img src="thumb-recomendaciones.jpg" alt="Recomendaciones" width="640" height="480" loading="lazy"><span>Recomendaciones</span></button></li>
+        <li data-cat="c"><button type="button" class="mini" data-full="demo-panel.png" data-t="Panel principal"><img src="thumb-panel.jpg" alt="Panel principal" width="640" height="480" loading="lazy"><span>Panel principal</span><small>Cortes abiertos y resumen del día.</small></button></li>
+        <li data-cat="c"><button type="button" class="mini" data-full="demo-informacion-finca.png" data-t="Información de la finca"><img src="thumb-informacion-finca.jpg" alt="Información de la finca" width="640" height="480" loading="lazy"><span>Información de la finca</span><small>Plantas por variedad y bloque.</small></button></li>
+        <li data-cat="c"><button type="button" class="mini" data-full="demo-informacion-color.png" data-t="Plantas por color"><img src="thumb-informacion-color.jpg" alt="Plantas por color" width="640" height="480" loading="lazy"><span>Plantas por color</span><small>Distribución porcentual por color.</small></button></li>
+        <li data-cat="c"><button type="button" class="mini" data-full="demo-corte.png" data-t="Registro de corte"><img src="thumb-corte.jpg" alt="Registro de corte" width="640" height="480" loading="lazy"><span>Registro de corte</span><small>Fecha, finca, bloque y variedad.</small></button></li>
+        <li data-cat="c"><button type="button" class="mini" data-full="demo-operadores.png" data-t="Registros por operador"><img src="thumb-operadores.jpg" alt="Registros por operador" width="640" height="480" loading="lazy"><span>Registros por operador</span><small>Quién registró y quién falta.</small></button></li>
+        <li data-cat="m"><button type="button" class="mini" data-full="demo-monitoreo.png" data-t="Monitoreo de la planta"><img src="thumb-monitoreo.jpg" alt="Monitoreo de la planta" width="640" height="480" loading="lazy"><span>Monitoreo de la planta</span><small>Revisión por tercio de la planta.</small></button></li>
+        <li data-cat="m"><button type="button" class="mini" data-full="demo-camas.png" data-t="Selección de camas"><img src="thumb-camas.jpg" alt="Selección de camas" width="640" height="480" loading="lazy"><span>Selección de camas</span><small>Camas por lado, para monitorear.</small></button></li>
+        <li data-cat="m"><button type="button" class="mini" data-full="demo-fitosanitario.png" data-t="Aplicaciones fitosanitarias"><img src="thumb-fitosanitario.jpg" alt="Aplicaciones fitosanitarias" width="640" height="480" loading="lazy"><span>Aplicaciones fitosanitarias</span><small>Aplicaciones registradas por finca.</small></button></li>
+        <li data-cat="m"><button type="button" class="mini" data-full="demo-recomendaciones.png" data-t="Recomendaciones"><img src="thumb-recomendaciones.jpg" alt="Recomendaciones" width="640" height="480" loading="lazy"><span>Recomendaciones</span><small>Alertas según el monitoreo.</small></button></li>
       </ul>
     </div>
   </section>
@@ -480,6 +523,20 @@ p{margin:0}
           <summary>¿Dónde se guardan los datos?</summary>
           <p>En la nube, con inicio de sesión para cada usuario.</p>
         </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="empezamos">
+    <div class="wrap">
+      <div class="config-card">
+        <p class="eyebrow">Acompañamiento directo</p>
+        <h2>Configuración a tu finca</h2>
+        <ul>
+          <li>Cargamos tus bloques, camas, variedades y cuadrillas de trabajo.</li>
+          <li>Definimos accesos para administrador, jefe de producción y cochero.</li>
+          <li>Probamos registros sin conexión y reportes de cierre diario.</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -558,17 +615,24 @@ p{margin:0}
   </div>
 <script>
 (function(){
-  var DATOS=[["demo-panel.png","Panel principal"],["demo-informacion-finca.png","Información de la finca"],["demo-informacion-color.png","Plantas por color"],["demo-corte.png","Registro de corte"],["demo-operadores.png","Registros por operador"],["demo-monitoreo.png","Monitoreo de la planta"],["demo-camas.png","Selección de camas"],["demo-fitosanitario.png","Aplicaciones fitosanitarias"],["demo-recomendaciones.png","Recomendaciones"]];
-  var visor=document.getElementById('visor'),img=document.getElementById('v-img'),cap=document.getElementById('v-cap'),i=0,previo=null;
-  function ver(n){i=(n+DATOS.length)%DATOS.length;img.src=DATOS[i][0];img.alt=DATOS[i][1];cap.textContent=DATOS[i][1]+'  ·  '+(i+1)+' / '+DATOS.length;}
-  function abrir(n){previo=document.activeElement;ver(n);visor.hidden=false;document.body.style.overflow='hidden';visor.querySelector('.v-cerrar').focus();}
+  var visor=document.getElementById('visor'),img=document.getElementById('v-img'),cap=document.getElementById('v-cap'),lista=[],i=0,previo=null;
+  function visibles(){return Array.prototype.filter.call(document.querySelectorAll('.mini'),function(b){return !b.parentNode.hidden;});}
+  function ver(n){i=(n+lista.length)%lista.length;var b=lista[i];img.src=b.dataset.full;img.alt=b.dataset.t;cap.textContent=b.dataset.t+'  ·  '+(i+1)+' / '+lista.length;}
+  function abrir(b){previo=document.activeElement;lista=visibles();ver(lista.indexOf(b));visor.hidden=false;document.body.style.overflow='hidden';visor.querySelector('.v-cerrar').focus();}
   function cerrar(){visor.hidden=true;document.body.style.overflow='';if(previo)previo.focus();}
-  document.querySelectorAll('.mini').forEach(function(b){b.addEventListener('click',function(){abrir(+b.dataset.i);});});
+  document.querySelectorAll('.mini').forEach(function(b){b.addEventListener('click',function(){abrir(b);});});
+  document.querySelectorAll('.filtro').forEach(function(f){f.addEventListener('click',function(){
+    document.querySelectorAll('.filtro').forEach(function(x){x.classList.toggle('activo',x===f);});
+    document.querySelectorAll('.galeria li').forEach(function(li){li.hidden=(f.dataset.f!=='todas'&&li.dataset.cat!==f.dataset.f);});
+  });});
   visor.querySelector('.v-cerrar').addEventListener('click',cerrar);
   visor.querySelector('.v-prev').addEventListener('click',function(){ver(i-1);});
   visor.querySelector('.v-next').addEventListener('click',function(){ver(i+1);});
   visor.addEventListener('click',function(e){if(e.target===visor||e.target.tagName==='FIGURE')cerrar();});
   document.addEventListener('keydown',function(e){if(visor.hidden)return;if(e.key==='Escape')cerrar();if(e.key==='ArrowLeft')ver(i-1);if(e.key==='ArrowRight')ver(i+1);});
+  var top=document.getElementById('topbar');
+  function compacta(){top.classList.toggle('compacto',window.scrollY>60);}
+  window.addEventListener('scroll',compacta,{passive:true});compacta();
 })();
 </script>
 <script>
